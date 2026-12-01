@@ -1,6 +1,7 @@
 # Multi-Format Invoice & Bank Statement Reconciler
 
 > Role: Forward Deployed AI Engineer (FDE) · Project 1
+> Build order: 11 of 40 · Status: not started
 
 ## Goal
 Ingest messy PDFs/scans via n8n, extract line items into strict schemas, and run a LangGraph matcher against PostgreSQL ledgers with a Slack human-approval gate before posting journal entries.
